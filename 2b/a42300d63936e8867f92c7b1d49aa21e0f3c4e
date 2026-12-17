@@ -1,0 +1,83 @@
+source/packages/peach-engine/core-abi/build/ios-host-sources.ts
+  s_68164d628b08f9::t_2ccd7c98555982 131
+source/scripts/check/ios-intent-delivery.ts
+  s_68164d628b08f9::t_3116905c9c301e 1-18,21-26,31-39,46,53-55,61-89,94-99,104-107
+  s_68164d628b08f9::t_6d3105698b7817 19-20,27-30,40-45,47-52,56-60,102-103
+  s_68164d628b08f9::t_93adc13456091b 90-93,100-101
+source/scripts/check/fixtures/app-intents/setup.ts
+  s_68164d628b08f9::t_fa110aa8be8eb3 1-16
+source/scripts/check/fixtures/app-intents/one.config.ts
+  s_68164d628b08f9::t_fa110aa8be8eb3 1-30
+source/packages/peach-engine/core-abi/apple/assemble.ts
+  s_68164d628b08f9::t_e9c5731c4a64c4 140-143
+  s_68164d628b08f9::t_2ccd7c98555982 23,135-136,145,180,186,258,261,370
+  s_68164d628b08f9::t_6d3105698b7817 137
+  s_68164d628b08f9::t_cebe7a49ddb086 138-139
+source/packages/peach-engine/core-abi/closure/build.ts
+  s_68164d628b08f9::t_2ccd7c98555982 1936
+source/scripts/check/fixtures/app-intents/package.json
+  s_68164d628b08f9::t_fa110aa8be8eb3 1-5
+source/packages/peach-engine/core-abi/ios/host.mm
+  s_68164d628b08f9::t_e9c5731c4a64c4 31,49,52,54,108-110,114-116
+  s_68164d628b08f9::t_2ccd7c98555982 51,53,56
+source/scripts/check/ios-app-intents.ts
+  s_68164d628b08f9::t_6d3105698b7817 1-43,48,52-57,59-61
+  s_68164d628b08f9::t_942a80ee57bee7 44-47,49-51,58
+source/packages/peach-engine/core-abi/ios/OneV3Updates.h
+  s_68164d628b08f9::t_202adcb6dfc82f 5
+source/scripts/check/ios-headless-updates.ts
+  s_68164d628b08f9::t_6d3105698b7817 16-36,74-82
+  s_68164d628b08f9::t_202adcb6dfc82f 55
+  s_68164d628b08f9::t_3c5d22dfd3af33 1-15,37-54,56-73,83-85
+source/packages/peach-engine/core-abi/build/swift-module.ts
+  s_68164d628b08f9::t_e9c5731c4a64c4 222-224
+  s_68164d628b08f9::t_6d3105698b7817 385
+  s_68164d628b08f9::t_2ccd7c98555982 217-221,229-230,233,298,387
+source/packages/peach-engine/core-abi/apple/app-native.ts
+  s_68164d628b08f9::t_6d3105698b7817 57-59,86-97,101
+  s_68164d628b08f9::t_2ccd7c98555982 12,24,31,34,43,46,64-85,98-100
+  s_68164d628b08f9::t_3daa10df75d46d 60
+source/packages/one-v3/src/platform/app-intents/index.native.ts
+  s_68164d628b08f9::t_dc515098f55a4f 11,41,53
+source/packages/one-v3/native/apple/ios/Nitro/HybridOneAppIntents.swift
+  s_68164d628b08f9::t_33ee8d0c69eeb6 16-19,22,67-70,80-81,84-85,112,114,120-122
+  s_68164d628b08f9::t_204edefa4a4f14 20-21,64-65
+  s_68164d628b08f9::t_8e6c6aa938699a 60
+  s_68164d628b08f9::t_b012fb6207f7e9 53,59,61,63
+  s_68164d628b08f9::t_e1c5f715071200 15
+  s_68164d628b08f9::t_2f8208eb0bbe06 66
+  s_68164d628b08f9::t_0d30c5b2f502a9 13,44
+source/packages/one-v3/src/build/ios/iosAppShell.ts
+  s_68164d628b08f9::t_6d3105698b7817 184,196-200,206,257,261
+  s_68164d628b08f9::t_2ccd7c98555982 181-183,185,201-203,210,280,288
+  s_68164d628b08f9::t_e9c5731c4a64c4 289-294,341-349,351,361,426-428,434,436,441,443,453
+  s_68164d628b08f9::t_941c79724be792 429-433
+source/scripts/check/fixtures/app-intents/app/index.tsx
+  s_68164d628b08f9::t_205c5e37ee824e 6-10
+  s_68164d628b08f9::t_fa110aa8be8eb3 1-5,11
+source/packages/peach-engine/core-abi/ios/OneV3Updates.swift
+  s_68164d628b08f9::t_202adcb6dfc82f 241-245,267-270
+source/packages/one-v3/docs/native/app-intents.md
+  s_68164d628b08f9::t_1c076b2e9a9cfd 110-111,123-125
+  s_68164d628b08f9::t_131082006ec34e 11-16,68-76,114-116,119-122
+source/packages/peach-engine/core-abi/ios/PeachReactViewController.mm
+  s_68164d628b08f9::t_e9c5731c4a64c4 755,759-760,775,780-787,792
+  s_68164d628b08f9::t_2ccd7c98555982 1309
+  s_68164d628b08f9::t_b01ac2340be520 1456,1543-1544
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.5",
+  "base_commit_sha": "2ba42300d63936e8867f92c7b1d49aa21e0f3c4e",
+  "prompts": {},
+  "sessions": {
+    "s_68164d628b08f9": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a28516-aba4-7491-9a44-61b181166d3f",
+        "model": "gpt-6.3-astra"
+      },
+      "human_author": "benjamin <benschac@gmail.com>"
+    }
+  }
+}
