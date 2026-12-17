@@ -1,0 +1,16 @@
+docs/ios-app-intents/ios-app-intents-1421.md
+  h_c20bab6e9a2613 1-249
+docs/ios-app-intents/probe-app-intents.sh
+  h_c20bab6e9a2613 1-136
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.5",
+  "base_commit_sha": "4176446b88d3671321da4d9abe4c4eebc0bc3688",
+  "prompts": {},
+  "humans": {
+    "h_c20bab6e9a2613": {
+      "author": "benjamin <benschac@gmail.com>"
+    }
+  }
+}
