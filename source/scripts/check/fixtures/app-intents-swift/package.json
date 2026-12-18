@@ -1,0 +1,5 @@
+{
+  "name": "one-intent-swift-fixture",
+  "private": true,
+  "dependencies": { "one": "*" }
+}
