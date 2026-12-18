@@ -1,0 +1,34 @@
+source/packages/one-v3/native/apple/ios/Nitro/HybridOneAppIntents.swift
+  s_da51efc9a239b2::t_2b59a86946f0c4 104,106-107,111,113
+  s_da51efc9a239b2::t_c20f3e3d3f77dc 173-179
+source/packages/one-v3/docs/native/app-intents.md
+  s_da51efc9a239b2::t_fc7a1dfde69331 88-89
+  s_da51efc9a239b2::t_257f861c292454 56-58
+source/packages/one-v3/src/build/ios/iosAppShell.ts
+  s_da51efc9a239b2::t_f27041b147b001 255,257
+  s_da51efc9a239b2::t_34aaf94482ee12 221-226
+  s_da51efc9a239b2::t_f322171fc83fa9 243
+  s_da51efc9a239b2::t_38309990509653 285-313,315-333,335-336
+source/packages/peach-engine/core-abi/apple/app-native.ts
+  s_da51efc9a239b2::t_7052b915cf6239 106
+  s_da51efc9a239b2::t_2b9f340e089324 84,86-89
+  s_da51efc9a239b2::t_b9a52e93f87a90 72-76
+source/packages/one-bundler/src/nativeAppManifest.ts
+  s_da51efc9a239b2::t_a8f7039be424fa 254-256
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.5",
+  "base_commit_sha": "5a62acccd7b946f34a99670e5fb93ee65a91f68a",
+  "prompts": {},
+  "sessions": {
+    "s_da51efc9a239b2": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "3eb4ccea-abb8-4747-9526-4747bf33345b",
+        "model": "claude-fable-5-2"
+      },
+      "human_author": "benjamin <benschac@gmail.com>"
+    }
+  }
+}
