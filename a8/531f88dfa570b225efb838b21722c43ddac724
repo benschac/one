@@ -1,0 +1,49 @@
+source/packages/one-v3/src/build/ios/iosAppShell.ts
+  s_da51efc9a239b2::t_8d01d7174829ab 11,20,302-375,433-439,459,470-471,473,479-480,505-574,576-591,603-605,614,621,623-645,649,660-666,668-673,677-727,729-753,1118
+  s_da51efc9a239b2::t_3c3da2cbe3df84 376-390
+  s_da51efc9a239b2::t_11f2e261297f98 575,595-602
+source/packages/peach-engine/core-abi/ios/assemble.ts
+  s_da51efc9a239b2::t_7607a4742b8aad 236
+  s_da51efc9a239b2::t_4bf8e8adf729dd 102
+  s_da51efc9a239b2::t_ce2b4a6d5614db 132
+source/packages/peach-engine/core-abi/apple/app-native.ts
+  s_da51efc9a239b2::t_a83a5ab5a9029a 270-272,278-283,290-291,293,295-300
+  s_da51efc9a239b2::t_78db26f4480de1 23-26
+  s_da51efc9a239b2::t_414840ca223e21 38
+  s_da51efc9a239b2::t_66cead85830a7f 51
+source/packages/one-v3/docs/native/app-intents.md
+  s_da51efc9a239b2::t_00289d613e3c3c 162
+  s_da51efc9a239b2::t_5f0316c6d7ec5d 12-14
+  s_da51efc9a239b2::t_0062317ced39c3 83-139
+  s_da51efc9a239b2::t_7676cc52d657e7 178-183
+source/packages/one-bundler/src/nativeAppManifest.ts
+  s_da51efc9a239b2::t_11ffe283f28534 232-237
+source/packages/peach-engine/core-abi/apple/assemble.ts
+  s_da51efc9a239b2::t_4ef3bf7719421b 141
+  s_da51efc9a239b2::t_00c319153c39ef 388
+  s_da51efc9a239b2::t_d9601b62baf02e 278-279
+  s_da51efc9a239b2::t_3c018c5c0b63c0 24-25
+source/packages/peach-engine/core-abi/closure/build.ts
+  s_da51efc9a239b2::t_17d4678b25a01e 512
+  s_da51efc9a239b2::t_56516a8d3863ad 355-356
+  s_da51efc9a239b2::t_2af71df61b11f1 1905-1907,1913-1918,1925-1930,1932,1934-1939
+  s_da51efc9a239b2::t_3b9c3a2b1eca06 413-416
+  s_da51efc9a239b2::t_02476320c0e061 3176
+  s_da51efc9a239b2::t_52fc06a8dde766 576
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.5",
+  "base_commit_sha": "a8531f88dfa570b225efb838b21722c43ddac724",
+  "prompts": {},
+  "sessions": {
+    "s_da51efc9a239b2": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "3eb4ccea-abb8-4747-9526-4747bf33345b",
+        "model": "claude-fable-5-2"
+      },
+      "human_author": "benjamin <benschac@gmail.com>"
+    }
+  }
+}
