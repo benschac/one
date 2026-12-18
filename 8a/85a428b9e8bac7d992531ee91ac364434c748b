@@ -1,0 +1,37 @@
+source/packages/one-bundler/src/nativeAppManifest.ts
+  s_da51efc9a239b2::t_3dbfcd82d2035f 236-238
+  s_da51efc9a239b2::t_53d2b837cd9210 245-246
+source/packages/one-v3/docs/native/app-intents.md
+  s_da51efc9a239b2::t_d848d882d4b0bf 139-163
+  s_da51efc9a239b2::t_0e2a2711af3384 51-56
+  s_da51efc9a239b2::t_be39190caea5f7 205-206
+source/packages/peach-engine/core-abi/closure/build.ts
+  s_da51efc9a239b2::t_673b5629f48694 356-363
+source/packages/one-v3/src/build/ios/iosAppShell.ts
+  s_da51efc9a239b2::t_8cab687e718f9f 189-190,195-208
+  s_da51efc9a239b2::t_0a1d150fb8deb1 254-255,264
+  s_da51efc9a239b2::t_2e6cf555bad0e4 413-418,420-426
+  s_da51efc9a239b2::t_57826178a496e4 739-740,749
+  s_da51efc9a239b2::t_ab39ce9b5fddf9 20
+  s_da51efc9a239b2::t_646f0577d6ad64 338-357
+  s_da51efc9a239b2::t_7730aaa27dc217 386
+  s_da51efc9a239b2::t_717c26494ba9ef 289-291,297-299
+source/packages/peach-engine/core-abi/apple/assemble.ts
+  s_da51efc9a239b2::t_c98897f1536f25 141-146
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.5",
+  "base_commit_sha": "8a85a428b9e8bac7d992531ee91ac364434c748b",
+  "prompts": {},
+  "sessions": {
+    "s_da51efc9a239b2": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "3eb4ccea-abb8-4747-9526-4747bf33345b",
+        "model": "claude-fable-5-2"
+      },
+      "human_author": "benjamin <benschac@gmail.com>"
+    }
+  }
+}
