@@ -1,0 +1,58 @@
+source/packages/one-v3/src/platform/app-intents/index.native.ts
+  s_da51efc9a239b2::t_25ec334695e81a 6,8-11,14,16-17,29-39,46-74,76,78-79,83,86,92,105-108
+source/packages/peach-engine/core-abi/native/one-service-inputs.ts
+  s_da51efc9a239b2::t_dbf7c1fbb4e5ee 8
+source/packages/peach-engine/core-abi/apple/app-native.ts
+  s_da51efc9a239b2::t_3a15b24ff66458 69
+  s_da51efc9a239b2::t_cf5bb944c43ed7 96,101
+source/packages/one-v3/native/apple/nitrogen/generated/shared/c++/HybridOneAppIntentsSpec.hpp
+  s_da51efc9a239b2::t_7cc0bc58dda080 56
+  s_da51efc9a239b2::t_cd99aaf995f673 58
+source/packages/one-v3/docs/native/app-intents.md
+  s_da51efc9a239b2::t_bb93e137b53dc7 66-69
+  s_da51efc9a239b2::t_b0fcda0a99f112 237-280
+  s_da51efc9a239b2::t_1af4c52c964f7b 301-306
+  s_da51efc9a239b2::t_b0fecc74d52b1c 289
+  s_da51efc9a239b2::t_8db9c4e41172d2 166-223
+source/packages/one-v3/native/apple/ios/OneAppIntentsDispatch.swift
+  s_da51efc9a239b2::t_e2616241467dc6 1-121
+source/packages/one-bundler/src/nativeAppManifest.ts
+  s_da51efc9a239b2::t_1078fac5ede573 240-243
+source/packages/one-v3/native/apple/nitrogen/generated/shared/c++/AppIntentInvocation.hpp
+  s_da51efc9a239b2::t_55c344b9b446f7 46,50,68-69,77,91
+source/packages/one-v3/src/build/ios/iosAppShell.ts
+  s_da51efc9a239b2::t_436984df299f51 1198-1203
+  s_da51efc9a239b2::t_f3219fa536b712 331
+  s_da51efc9a239b2::t_2164118c260235 233
+  s_da51efc9a239b2::t_bfba5f7ae10324 216
+  s_da51efc9a239b2::t_4c1ade62c7005f 326-327
+  s_da51efc9a239b2::t_c7bba280c98ad0 194-197
+  s_da51efc9a239b2::t_d12b4a39484440 325,328-330,332-346
+source/packages/one-v3/native/apple/ios/Nitro/HybridOneAppIntents.swift
+  s_da51efc9a239b2::t_ca37b5efb71dae 3-5,12-20,24-25,27-28,34,44,47-68,87-105,107-126,128-143,145-146,150,158-169,182,203-211,223-225,227,230,232-233,238-242,247-251,255,258-259
+source/packages/one-v3/src/platform/app-intents/unavailable.ts
+  s_da51efc9a239b2::t_85db7a3ae144bd 2,4
+source/packages/one-v3/src/platform/app-intents/contracts.ts
+  s_da51efc9a239b2::t_cabcdd5c3bd846 5-6
+  s_da51efc9a239b2::t_f8f58be7d32db6 8-30
+source/packages/one-v3/native/apple/nitrogen/generated/shared/c++/HybridOneAppIntentsSpec.cpp
+  s_da51efc9a239b2::t_55c344b9b446f7 18
+source/packages/one-v3/src/platform/specs/OneAppIntents.nitro.ts
+  s_da51efc9a239b2::t_0780dd848793ba 9-11,13-14
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.5",
+  "base_commit_sha": "e2f5799bf64a86ddf05b92a2a0f11566d6324ddc",
+  "prompts": {},
+  "sessions": {
+    "s_da51efc9a239b2": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "3eb4ccea-abb8-4747-9526-4747bf33345b",
+        "model": "claude-fable-5-2"
+      },
+      "human_author": "benjamin <benschac@gmail.com>"
+    }
+  }
+}
