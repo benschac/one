@@ -1,0 +1,54 @@
+source/scripts/check/fixtures/app-intents-swift/package.json
+  s_da51efc9a239b2::t_fe06243603bf55 1-5
+source/scripts/check/fixtures/app-intents-swift/native/FixtureIntents/Shortcuts.swift
+  s_da51efc9a239b2::t_22e8436b30393a 1-25
+source/scripts/check/fixtures/app-intents/package.json
+  s_da51efc9a239b2::t_7bb07a96259e27 1-5
+source/scripts/check/ios-intent-delivery.ts
+  s_da51efc9a239b2::t_cf0234f8325ed0 1-332
+  s_da51efc9a239b2::t_56847e5fea4706 333-337
+source/scripts/check/fixtures/app-intents/one.config.ts
+  s_da51efc9a239b2::t_1469935d968c2f 1-31
+source/scripts/check/fixtures/app-intents-swift/native/FixtureIntents/Package.swift
+  s_da51efc9a239b2::t_f876ffddca384a 1-10
+source/scripts/check/ios-app-intents.ts
+  s_da51efc9a239b2::t_b117b77085d766 19
+  s_da51efc9a239b2::t_a524d3eef343e1 1-18,20-50,56-113,116-196
+  s_da51efc9a239b2::t_b8c0ade09e30df 51-55
+  s_da51efc9a239b2::t_5ab9d0063acd26 114-115
+source/scripts/check/fixtures/app-intents/setup.ts
+  s_da51efc9a239b2::t_6af0661ae4ff8b 1-16
+source/scripts/check/fixtures/app-intents-swift/app/index.tsx
+  s_da51efc9a239b2::t_d2cf2c24cac5ea 1-11
+source/scripts/check/fixtures/app-intents-swift/setup.ts
+  s_da51efc9a239b2::t_f3289fcec55bbf 1-30
+source/scripts/check/ios-headless-updates.ts
+  s_da51efc9a239b2::t_c270c7e04fd25d 1-85
+source/scripts/check/fixtures/app-intents/app/index.tsx
+  s_da51efc9a239b2::t_674e7d38deab3e 1-11
+source/scripts/check/fixtures/app-intents-swift/native/FixtureIntents/.gitignore
+  s_da51efc9a239b2::t_9ef2c761cfdb81 1
+source/scripts/check/fixtures/app-intents-swift/native/FixtureIntents/Visit.swift
+  s_da51efc9a239b2::t_dc58c8668fd200 1-24
+source/scripts/check/fixtures/app-intents-swift/one.config.ts
+  s_da51efc9a239b2::t_b58cb9bd7e9b26 1-20
+  s_da51efc9a239b2::t_71e5d467237ff1 21-22
+source/scripts/check/fixtures/app-intents-swift/native/FixtureIntents/Places.swift
+  s_da51efc9a239b2::t_aa9265cb9960f0 1-38
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.5",
+  "base_commit_sha": "c5287bebc1c1144d4bb8904bdfd04a15f650a453",
+  "prompts": {},
+  "sessions": {
+    "s_da51efc9a239b2": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "3eb4ccea-abb8-4747-9526-4747bf33345b",
+        "model": "claude-fable-5-2"
+      },
+      "human_author": "benjamin <benschac@gmail.com>"
+    }
+  }
+}
